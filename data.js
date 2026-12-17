@@ -16,11 +16,11 @@
 // DATA_META — auto-managed by dashboard_data_writer.update_data_meta()
 var DATA_META = {
   "reporting_period": {
-    "start": "2026-12-08",
-    "end": "2026-12-15"
+    "start": "2026-12-10",
+    "end": "2026-12-17"
   },
-  "prices_as_of": "2026-12-15T00:00:41Z",
-  "fundamentals_as_of": "2026-12-15T00:00:41Z",
+  "prices_as_of": "2026-12-17T02:28:09Z",
+  "fundamentals_as_of": "2026-12-17T02:28:09Z",
   "news_lookback_days": 3,
   "sources": {
     "price": {
@@ -45,7 +45,7 @@ var DATA_META = {
     "with_fundamentals": 39,
     "missing_data": 9
   },
-  "computed_at": "2026-12-15T00:00:41Z",
+  "computed_at": "2026-12-17T02:28:09Z",
   "schema_version": 1
 };
 
