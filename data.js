@@ -19,8 +19,8 @@ var DATA_META = {
     "start": "2026-12-10",
     "end": "2026-12-17"
   },
-  "prices_as_of": "2026-12-17T02:29:30Z",
-  "fundamentals_as_of": "2026-12-17T02:29:30Z",
+  "prices_as_of": "2026-12-17T02:32:49Z",
+  "fundamentals_as_of": "2026-12-17T02:32:49Z",
   "news_lookback_days": 3,
   "sources": {
     "price": {
@@ -45,7 +45,7 @@ var DATA_META = {
     "with_fundamentals": 39,
     "missing_data": 9
   },
-  "computed_at": "2026-12-17T02:29:30Z",
+  "computed_at": "2026-12-17T02:32:49Z",
   "schema_version": 1
 };
 
